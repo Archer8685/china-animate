@@ -77,10 +77,9 @@ main { width: min(1180px, calc(100% - 64px)); margin: auto; }
 .filter-progress { position: sticky; z-index: 5; top: 12px; display: flex; align-items: center; width: fit-content; gap: 8px; margin: -8px 0 14px auto; padding: 8px 12px; color: white; border-radius: 100px; background: var(--blue); box-shadow: 0 7px 24px #2f56a62c; font-size: 11px; }
 .filter-progress span { width: 12px; height: 12px; border: 2px solid #ffffff55; border-top-color: white; border-radius: 50%; animation: spin .7s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
-.load-more-wrap { display: flex; flex-direction: column; align-items: center; gap: 13px; padding: 32px 0 0; }
-.load-more-wrap p { margin: 0; color: #77736b; font: 400 10px 'DM Mono', monospace; }
-.auto-load { display: flex; align-items: center; gap: 8px; color: #77736b; font-size: 11px; }
-.auto-load span { width: 12px; height: 12px; border: 2px solid var(--line); border-top-color: var(--blue); border-radius: 50%; animation: spin .7s linear infinite; }
+.ranking-pagination { display: flex; justify-content: center; gap: 12px; padding: 32px 0 0; }
+.ranking-pagination button, .status.error button { border: 1px solid var(--line); border-radius: 8px; color: var(--ink); background: white; padding: 10px 15px; font: inherit; cursor: pointer; }
+.ranking-pagination button:disabled { opacity: .45; cursor: default; }
 footer { display: flex; justify-content: space-between; padding: 28px 0 38px; border-top: 1px solid var(--ink); font: 400 10px 'DM Mono', monospace; color: #77736b; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
 :focus-visible { outline: 3px solid #2f56a670; outline-offset: 3px; }
